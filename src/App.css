@@ -1,0 +1,175 @@
+/* ==========================================================================
+   App.css – Modernized Vite + React starter styles
+   ========================================================================== */
+
+/* === Root & Layout === */
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+  min-height: 100vh;
+
+  /* Center content vertically on tall screens */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  font-family: system-ui, -apple-system, BlinkMacOS, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+/* === Color & Theme Variables === */
+:root {
+  --color-primary: #646cff;
+  --color-primary-light: #8288ff;
+  --color-primary-dark: #535bf2;
+  --color-react: #61dafb;
+  --color-text: #1a1a1a;
+  --color-text-light: #333;
+  --color-bg: #ffffff;
+  --color-bg-secondary: #f8f9fa;
+  --color-border: #e0e0e0;
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.08);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.1);
+  --transition: all 0.25s ease;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-text: #e0e0e0;
+    --color-text-light: #cccccc;
+    --color-bg: #0f0f17;
+    --color-bg-secondary: #1a1a24;
+    --color-border: #333344;
+    --shadow-sm: 0 1px 6px rgba(0, 0, 0, 0.4);
+    --shadow-md: 0 6px 20px rgba(0, 0, 0, 0.35);
+  }
+}
+
+/* === Logo / Brand === */
+.logo {
+  height: 5.5em;
+  padding: 1.25em;
+  will-change: filter;
+  transition: var(--transition);
+  filter: drop-shadow(0 0 0.75em rgba(100, 108, 255, 0.3));
+}
+
+.logo:hover {
+  filter: drop-shadow(0 0 2em var(--color-primary));
+}
+
+.logo.react {
+  filter: drop-shadow(0 0 0.75em rgba(97, 218, 251, 0.4));
+}
+
+.logo.react:hover {
+  filter: drop-shadow(0 0 2.2em var(--color-react));
+}
+
+/* Optional subtle spin – only when user prefers reduced motion is off */
+@media (prefers-reduced-motion: no-preference) {
+  .logo.spin {
+    animation: logo-spin infinite 22s linear;
+  }
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* === Card / Content blocks === */
+.card {
+  padding: 2.5em 2em;
+  background: var(--color-bg-secondary);
+  border-radius: 1rem;
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-md);
+  transition: var(--transition);
+  width: 100%;
+  max-width: 700px;
+  margin: 1.5rem 0;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.12);
+}
+
+/* === Links & Read-the-docs === */
+.read-the-docs {
+  color: #888;
+  font-size: 0.9rem;
+  margin-top: 2rem;
+  opacity: 0.8;
+  transition: opacity 0.3s ease;
+}
+
+.read-the-docs:hover {
+  opacity: 1;
+  color: var(--color-primary);
+}
+
+/* === Typography helpers === */
+h1, h2, h3 {
+  color: var(--color-text);
+  line-height: 1.2;
+}
+
+a {
+  font-weight: 500;
+  color: var(--color-primary);
+  text-decoration: inherit;
+  transition: var(--transition);
+}
+
+a:hover {
+  color: var(--color-primary-dark);
+}
+
+/* === Buttons (optional – if you add them later) === */
+button,
+.btn {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: var(--color-bg-secondary);
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+button:hover,
+.btn:hover {
+  border-color: var(--color-primary);
+  background-color: var(--color-primary-light);
+  color: white;
+}
+
+/* ==========================================================================
+   Responsive adjustments
+   ========================================================================== */
+
+@media (max-width: 768px) {
+  #root {
+    padding: 1.5rem 1rem;
+  }
+
+  .logo {
+    height: 4.5em;
+    padding: 1em;
+  }
+
+  .card {
+    padding: 1.8em 1.4em;
+  }
+}

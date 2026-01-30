@@ -1,0 +1,9 @@
+{
+  "compilerOptions": {
+    "jsx": "react-jsx",           // ← very important for Vite
+    "jsxImportSource": "react",   // optional but good
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "types": ["vite/client"]      // if using vite/client.d.ts
+  }
+}
